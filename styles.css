@@ -1,0 +1,98 @@
+body{
+    background-color: black;
+    color: white;
+    font-size: 90px;
+}
+
+.background{
+    z-index: -1;
+    font-family: monospace;
+    user-select: none;
+    color: red;
+    font-size: 60px;
+    /* opacity: .6; */
+    transition: color 0.5s ease, opacity 0.5s ease;
+}
+
+.background-flicker-b{
+    color: black;
+    /* opacity: .6; */
+}
+
+.background-flicker-w{
+    color: white;
+    /* opacity: .6; */
+}
+
+.box{
+    display: flex;
+    flex-direction: column;
+    z-index: 3;
+    position : fixed;
+    align-items: center;
+    top : 20vh;
+    left: 33vw;
+    height: 610px;
+    width: 610px;
+    /* border: 15px solid rgba(0, 255, 255, 0.209);
+    border-radius: 15px; */
+    box-shadow: 0 0 50px #14b4e0a1;
+    background-color: #14b4e02b;
+    backdrop-filter: blur(30px);
+    padding: 6px;
+    
+}
+
+.row{
+    display: flex;
+}
+
+.gaper{
+  gap : .5em; 
+}
+
+.button-box{
+    margin: auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background-color: aliceblue;
+
+    height: 360px;
+    width: 360px;
+    border-radius: 25px;
+}
+
+.emptyButt:hover{
+  background-color : #f4989d60;
+  transform : scale(1.2);
+}
+
+.emptyButt{
+    background-color: #F4989C;
+    font-size: 40px;
+    height: 120px;
+    width: 120px;
+    transition : background-color 0.2s ease;
+}
+
+.text-box{
+    font-size: 60px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    padding: 8px;
+    /* top: 50px; */
+    color: #F4989C;
+}
+
+.Score{
+    font-size: 40px;
+}
+
+
+.ResetButt{
+  background-color : #F4989C;
+  font-size : 25px;  
+}
+
