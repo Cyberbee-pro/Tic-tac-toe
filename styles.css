@@ -2,9 +2,11 @@ body{
     background-color: black;
     color: white;
     font-size: 90px;
+    overflow : hidden;
 }
 
 .background{
+    overflow : hidden;
     z-index: -1;
     font-family: monospace;
     user-select: none;
